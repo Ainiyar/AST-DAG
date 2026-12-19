@@ -1,0 +1,19 @@
+[package]
+name = "astdag-java-replay"
+version = "0.1.0"
+edition = "2024"
+
+[features]
+phase9-service = []
+position-work = []
+
+[dependencies]
+hashbrown = { version = "=0.16.0", default-features = false, features = ["raw-entry"] }
+memchr = "2"
+regex = "=1.11.1"
+regex-syntax = "=0.8.5"
+streaming-iterator = "0.1.9"
+tree-sitter = "=0.25.10"
+tree-sitter-java = "=0.23.5"
+
+tree-sitter-python = "=0.25.0"

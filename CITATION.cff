@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Please cite this version of the replication package."
+title: "Which Files Need Reanalysis When a Tree-sitter Query Changes? Replication Package"
+version: "1.0.0"
+authors:
+  - family-names: Xilali
+    given-names: Ainiyaer
+    orcid: "https://orcid.org/0009-0006-7780-1019"
+  - family-names: Chen
+    given-names: Yutian
+    orcid: "https://orcid.org/0009-0003-6180-0378"
